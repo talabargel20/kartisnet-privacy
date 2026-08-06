@@ -1,28 +1,745 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Privacy Policy - Kartisnet</title>
+  <meta charset="UTF-8" />
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  />
+
+  <title>Kartisnet Privacy Policy</title>
+
+  <style>
+    :root {
+      --primary: #337284;
+      --primary-dark: #245865;
+      --background: #eef5f7;
+      --card: #ffffff;
+      --text: #1f343a;
+      --muted: #6c8086;
+      --border: #d7e5e9;
+      --accent: #f7c04a;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family:
+        Inter,
+        -apple-system,
+        BlinkMacSystemFont,
+        "Segoe UI",
+        Arial,
+        sans-serif;
+      color: var(--text);
+      background:
+        radial-gradient(
+          circle at top left,
+          rgba(51, 114, 132, 0.16),
+          transparent 34%
+        ),
+        var(--background);
+      line-height: 1.7;
+    }
+
+    .page {
+      width: min(100% - 32px, 960px);
+      margin: 0 auto;
+      padding: 40px 0 56px;
+    }
+
+    .hero {
+      position: relative;
+      overflow: hidden;
+      background:
+        linear-gradient(
+          135deg,
+          var(--primary-dark),
+          var(--primary)
+        );
+      border-radius: 28px;
+      padding: 42px 34px;
+      color: #ffffff;
+      box-shadow:
+        0 20px 50px rgba(36, 88, 101, 0.22);
+      margin-bottom: 24px;
+    }
+
+    .hero::before,
+    .hero::after {
+      content: "";
+      position: absolute;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.08);
+    }
+
+    .hero::before {
+      width: 220px;
+      height: 220px;
+      top: -110px;
+      right: -70px;
+    }
+
+    .hero::after {
+      width: 140px;
+      height: 140px;
+      bottom: -70px;
+      left: -40px;
+    }
+
+    .brand {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 28px;
+    }
+
+    .brand-mark {
+      width: 64px;
+      height: 64px;
+      border-radius: 20px;
+      display: grid;
+      place-items: center;
+      background: #ffffff;
+      color: var(--primary);
+      font-size: 30px;
+      box-shadow:
+        0 10px 28px rgba(0, 0, 0, 0.16);
+    }
+
+    .brand-name {
+      margin: 0;
+      font-size: 26px;
+      font-weight: 800;
+      letter-spacing: -0.4px;
+    }
+
+    .brand-subtitle {
+      margin: 2px 0 0;
+      color: rgba(255, 255, 255, 0.8);
+      font-size: 14px;
+    }
+
+    .hero h1 {
+      position: relative;
+      z-index: 1;
+      margin: 0;
+      font-size: clamp(32px, 6vw, 52px);
+      line-height: 1.08;
+      letter-spacing: -1.2px;
+    }
+
+    .hero-description {
+      position: relative;
+      z-index: 1;
+      max-width: 720px;
+      margin: 18px 0 0;
+      font-size: 17px;
+      color: rgba(255, 255, 255, 0.88);
+    }
+
+    .updated {
+      position: relative;
+      z-index: 1;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin-top: 22px;
+      padding: 8px 13px;
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.1);
+      font-size: 13px;
+      color: rgba(255, 255, 255, 0.9);
+    }
+
+    .notice {
+      display: flex;
+      gap: 14px;
+      align-items: flex-start;
+      background: #fff9e8;
+      border: 1px solid #f1dda0;
+      border-radius: 18px;
+      padding: 18px 20px;
+      margin-bottom: 24px;
+    }
+
+    .notice-icon {
+      flex: 0 0 42px;
+      width: 42px;
+      height: 42px;
+      border-radius: 14px;
+      display: grid;
+      place-items: center;
+      background: var(--accent);
+      color: #4f3a00;
+      font-size: 21px;
+    }
+
+    .notice p {
+      margin: 0;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 26px;
+      margin-bottom: 18px;
+      box-shadow:
+        0 10px 30px rgba(31, 52, 58, 0.07);
+    }
+
+    .section-heading {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+
+    .section-icon {
+      flex: 0 0 44px;
+      width: 44px;
+      height: 44px;
+      border-radius: 14px;
+      display: grid;
+      place-items: center;
+      color: var(--primary);
+      background: #eaf3f5;
+      font-size: 21px;
+    }
+
+    h2 {
+      margin: 0;
+      color: var(--primary-dark);
+      font-size: 23px;
+      line-height: 1.25;
+    }
+
+    h3 {
+      margin: 22px 0 8px;
+      font-size: 17px;
+      color: var(--primary-dark);
+    }
+
+    p {
+      margin: 0 0 14px;
+    }
+
+    ul {
+      margin: 10px 0 0;
+      padding-left: 22px;
+    }
+
+    li {
+      margin-bottom: 9px;
+    }
+
+    .data-grid {
+      display: grid;
+      grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+      gap: 14px;
+      margin-top: 16px;
+    }
+
+    .data-item {
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 16px;
+      background: #f9fcfc;
+    }
+
+    .data-item strong {
+      display: block;
+      margin-bottom: 4px;
+      color: var(--primary-dark);
+    }
+
+    .provider-list {
+      display: grid;
+      grid-template-columns:
+        repeat(3, minmax(0, 1fr));
+      gap: 12px;
+      margin-top: 16px;
+    }
+
+    .provider {
+      text-align: center;
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 18px 12px;
+      background: #f9fcfc;
+      font-weight: 700;
+      color: var(--primary-dark);
+    }
+
+    .contact-box {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 16px;
+    }
+
+    .contact-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      padding: 12px 16px;
+      border-radius: 14px;
+      color: #ffffff;
+      background: var(--primary);
+      text-decoration: none;
+      font-weight: 700;
+      transition:
+        transform 0.2s ease,
+        background 0.2s ease;
+    }
+
+    .contact-link:hover {
+      background: var(--primary-dark);
+      transform: translateY(-1px);
+    }
+
+    .deletion-box {
+      border: 1px solid #bdd5dc;
+      background: #edf6f8;
+      border-radius: 18px;
+      padding: 20px;
+      margin-top: 14px;
+    }
+
+    .deletion-box strong {
+      color: var(--primary-dark);
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+      padding: 20px 12px 0;
+    }
+
+    footer strong {
+      color: var(--primary-dark);
+    }
+
+    @media (max-width: 700px) {
+      .page {
+        width: min(100% - 20px, 960px);
+        padding-top: 18px;
+      }
+
+      .hero {
+        padding: 30px 22px;
+        border-radius: 22px;
+      }
+
+      .brand {
+        align-items: flex-start;
+      }
+
+      .brand-mark {
+        width: 56px;
+        height: 56px;
+      }
+
+      .card {
+        padding: 21px 18px;
+        border-radius: 18px;
+      }
+
+      .data-grid,
+      .provider-list {
+        grid-template-columns: 1fr;
+      }
+
+      .notice {
+        padding: 16px;
+      }
+    }
+  </style>
 </head>
+
 <body>
-  <h1>Privacy Policy</h1>
-  <p>Kartisnet respects your privacy. This Privacy Policy explains how we collect, use, and protect your information.</p>
-  
-  <h2>Information We Collect</h2>
-  <ul>
-    <li>Email address (for login and communication)</li>
-    <li>Name and basic profile information (from Google or Facebook login)</li>
-    <li>Order details and ticket purchases</li>
-  </ul>
-  
-  <h2>How We Use Information</h2>
-  <p>We use the collected data only to provide authentication, process orders, and improve our services. We do not sell or share your data with third parties.</p>
-  
-  <h2>Data Deletion</h2>
-  <p>You can request deletion of your account and personal data at any time by contacting us at: <strong>support@kartisnetapp.com</strong>.</p>
-  
-  <h2>Contact</h2>
-  <p>If you have questions about this policy, contact us at: <strong>support@kartisnetapp.com</strong>.</p>
+  <main class="page">
+    <section class="hero">
+      <div class="brand">
+        <div class="brand-mark">🎟️</div>
+
+        <div>
+          <p class="brand-name">Kartisnet</p>
+          <p class="brand-subtitle">
+            Secure ticket purchasing and management
+          </p>
+        </div>
+      </div>
+
+      <h1>Privacy Policy</h1>
+
+      <p class="hero-description">
+        This Privacy Policy explains how Kartisnet collects,
+        uses, stores, protects, and shares personal information
+        when users access our mobile application and related
+        services.
+      </p>
+
+      <div class="updated">
+        Last updated: August 6, 2026
+      </div>
+    </section>
+
+    <section class="notice">
+      <div class="notice-icon">🔒</div>
+
+      <p>
+        Kartisnet is committed to protecting user privacy and
+        using personal information only for legitimate service,
+        security, payment, support, and legal purposes.
+      </p>
+    </section>
+
+    <section class="card">
+      <div class="section-heading">
+        <div class="section-icon">ℹ️</div>
+        <h2>1. About Kartisnet</h2>
+      </div>
+
+      <p>
+        Kartisnet is a digital platform for purchasing, managing,
+        transferring, and reselling event tickets. The application
+        may provide account management, order processing,
+        notifications, payment services, ticket verification,
+        customer support, and anti-fraud features.
+      </p>
+    </section>
+
+    <section class="card">
+      <div class="section-heading">
+        <div class="section-icon">📋</div>
+        <h2>2. Information We Collect</h2>
+      </div>
+
+      <p>
+        Depending on how you use the application, we may collect
+        the following categories of information:
+      </p>
+
+      <div class="data-grid">
+        <div class="data-item">
+          <strong>Account information</strong>
+          Name, email address, phone number, profile image,
+          authentication provider, and user identifier.
+        </div>
+
+        <div class="data-item">
+          <strong>Identity and profile details</strong>
+          Information voluntarily provided in the account,
+          including identification details when required for
+          security or ticket verification.
+        </div>
+
+        <div class="data-item">
+          <strong>Order and ticket information</strong>
+          Event details, selected seats, ticket purchases,
+          cancellations, refunds, resale listings, and order
+          history.
+        </div>
+
+        <div class="data-item">
+          <strong>Payment-related information</strong>
+          Payment status, transaction references, refund data,
+          and limited payment metadata. Full card details are
+          processed by Stripe and are not stored by Kartisnet.
+        </div>
+
+        <div class="data-item">
+          <strong>Device and technical information</strong>
+          Device platform, app version, login activity, crash
+          reports, push notification token, and security logs.
+        </div>
+
+        <div class="data-item">
+          <strong>Support information</strong>
+          Messages, support requests, accessibility requests,
+          and information submitted when contacting us.
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="section-heading">
+        <div class="section-icon">🔑</div>
+        <h2>3. Social Login</h2>
+      </div>
+
+      <p>
+        Users may sign in using supported third-party providers,
+        including Facebook and Google. When a user chooses social
+        login, Kartisnet may receive basic account information
+        permitted by the user and the provider, such as:
+      </p>
+
+      <ul>
+        <li>Name</li>
+        <li>Email address</li>
+        <li>Profile image</li>
+        <li>Provider-specific user identifier</li>
+      </ul>
+
+      <p>
+        This information is used to authenticate the user, create
+        or access the correct Kartisnet account, prevent duplicate
+        accounts, and provide account-related services.
+      </p>
+    </section>
+
+    <section class="card">
+      <div class="section-heading">
+        <div class="section-icon">⚙️</div>
+        <h2>4. How We Use Information</h2>
+      </div>
+
+      <p>We may use personal information to:</p>
+
+      <ul>
+        <li>Create, authenticate, and manage user accounts.</li>
+        <li>Process ticket purchases and resale transactions.</li>
+        <li>Send order confirmations, cancellation updates, refund updates, and event reminders.</li>
+        <li>Generate, secure, and validate digital tickets and QR codes.</li>
+        <li>Prevent fraud, duplicate tickets, abuse, and unauthorized access.</li>
+        <li>Provide customer support and respond to user requests.</li>
+        <li>Monitor reliability, investigate crashes, and improve the application.</li>
+        <li>Comply with applicable laws, regulations, and legal obligations.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <div class="section-heading">
+        <div class="section-icon">🤝</div>
+        <h2>5. Service Providers and Data Sharing</h2>
+      </div>
+
+      <p>
+        Kartisnet does not sell personal information. Information
+        may be shared only when necessary to provide the service,
+        protect users, process payments, or comply with legal
+        obligations.
+      </p>
+
+      <div class="provider-list">
+        <div class="provider">Firebase</div>
+        <div class="provider">Stripe</div>
+        <div class="provider">Brevo</div>
+      </div>
+
+      <h3>Examples of permitted sharing</h3>
+
+      <ul>
+        <li>
+          Authentication, database, analytics, notifications,
+          and crash reporting services.
+        </li>
+        <li>
+          Payment processors for payment and refund processing.
+        </li>
+        <li>
+          Email delivery providers for transactional messages.
+        </li>
+        <li>
+          Authorities or legal bodies when disclosure is required
+          by law.
+        </li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <div class="section-heading">
+        <div class="section-icon">🛡️</div>
+        <h2>6. Data Security</h2>
+      </div>
+
+      <p>
+        Kartisnet uses reasonable technical and organizational
+        safeguards designed to protect personal information from
+        unauthorized access, misuse, disclosure, alteration, or
+        loss.
+      </p>
+
+      <ul>
+        <li>Secure authentication mechanisms.</li>
+        <li>Encrypted network communication.</li>
+        <li>Access controls and database security rules.</li>
+        <li>Secure third-party payment processing.</li>
+        <li>Application monitoring and fraud-prevention measures.</li>
+      </ul>
+
+      <p>
+        No method of electronic storage or transmission is fully
+        secure, and therefore absolute security cannot be
+        guaranteed.
+      </p>
+    </section>
+
+    <section class="card">
+      <div class="section-heading">
+        <div class="section-icon">⏳</div>
+        <h2>7. Data Retention</h2>
+      </div>
+
+      <p>
+        Personal information is retained only for as long as
+        necessary to provide the service, maintain transaction
+        records, protect against fraud, resolve disputes, comply
+        with legal obligations, and enforce our agreements.
+      </p>
+
+      <p>
+        Certain order, payment, refund, and security records may
+        be retained after account deletion when required for legal,
+        accounting, fraud-prevention, or regulatory purposes.
+      </p>
+    </section>
+
+    <section class="card">
+      <div class="section-heading">
+        <div class="section-icon">👤</div>
+        <h2>8. Your Rights and Choices</h2>
+      </div>
+
+      <p>
+        Subject to applicable law, users may request to:
+      </p>
+
+      <ul>
+        <li>Access personal information held about them.</li>
+        <li>Correct or update inaccurate information.</li>
+        <li>Delete their account and eligible personal information.</li>
+        <li>Withdraw optional marketing preferences.</li>
+        <li>Ask questions about how their information is used.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <div class="section-heading">
+        <div class="section-icon">🗑️</div>
+        <h2>9. Account and Data Deletion</h2>
+      </div>
+
+      <p>
+        Users may request deletion of their Kartisnet account and
+        associated personal information by contacting us.
+      </p>
+
+      <div class="deletion-box">
+        <strong>Deletion request process:</strong>
+
+        <ol>
+          <li>
+            Send an email from the address associated with the
+            Kartisnet account.
+          </li>
+          <li>
+            Use the subject line:
+            <strong>Kartisnet Account Deletion Request</strong>.
+          </li>
+          <li>
+            Include the account email address and any information
+            needed to verify account ownership.
+          </li>
+        </ol>
+
+        <p>
+          Once identity and ownership are verified, eligible data
+          will be deleted within a reasonable period, subject to
+          legal and operational retention requirements.
+        </p>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="section-heading">
+        <div class="section-icon">👶</div>
+        <h2>10. Children's Privacy</h2>
+      </div>
+
+      <p>
+        Kartisnet is not intended for children who are not legally
+        permitted to enter into transactions or use the service
+        without parental or guardian consent. We do not knowingly
+        collect personal information from children in violation of
+        applicable law.
+      </p>
+    </section>
+
+    <section class="card">
+      <div class="section-heading">
+        <div class="section-icon">🌍</div>
+        <h2>11. International Processing</h2>
+      </div>
+
+      <p>
+        Some service providers may process information in
+        countries outside the user's country of residence. Where
+        applicable, Kartisnet relies on appropriate legal,
+        contractual, and security safeguards for such processing.
+      </p>
+    </section>
+
+    <section class="card">
+      <div class="section-heading">
+        <div class="section-icon">🔄</div>
+        <h2>12. Changes to This Policy</h2>
+      </div>
+
+      <p>
+        Kartisnet may update this Privacy Policy from time to time.
+        The updated version will be published on this page with a
+        revised “Last updated” date. Material changes may also be
+        communicated through the application or by email.
+      </p>
+    </section>
+
+    <section class="card">
+      <div class="section-heading">
+        <div class="section-icon">✉️</div>
+        <h2>13. Contact Us</h2>
+      </div>
+
+      <p>
+        For privacy questions, data requests, account deletion, or
+        support, contact Kartisnet:
+      </p>
+
+      <div class="contact-box">
+        <a
+          class="contact-link"
+          href="mailto:test@kartisnet.co.il"
+        >
+          ✉️ test@kartisnet.co.il
+        </a>
+
+        <a
+          class="contact-link"
+          href="https://kartisnet.co.il"
+        >
+          🌐 kartisnet.co.il
+        </a>
+      </div>
+    </section>
+
+    <footer>
+      © 2026 <strong>Kartisnet</strong>. All rights reserved.
+    </footer>
+  </main>
 </body>
 </html>
